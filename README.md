@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:17131F,45:5B4678,100:A78BC4&text=Mariam%20Nabil&fontColor=F7F1FC&fontSize=54&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20thoughtful%20digital%20experiences&descAlignY=60&descSize=15" alt="Mariam Nabil — Full-Stack Developer" />
+<img width="100%" src="https://raw.githubusercontent.com/engmariamnabil06-bit/engmariamnabil06-bit/main/assets/banner.png" alt="Mariam Nabil — Full-Stack Developer" />
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=C8A8E8&center=true&vCenter=true&width=650&lines=Turning+ideas+into+useful+digital+experiences;Learning%2C+building%2C+and+getting+better+every+day;Web+Development+%7C+Creative+Problem+Solving" alt="Animated introduction" />
@@ -124,8 +124,7 @@ Contributed to organizing and web-design efforts, helping bring a collaborative 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=engmariamnabil06-bit&show_icons=true&hide_border=true&bg_color=17131F&title_color=C8A8E8&icon_color=A78BC4&text_color=E9E1F0&rank_icon=github" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=engmariamnabil06-bit&layout=compact&hide_border=true&bg_color=17131F&title_color=C8A8E8&text_color=E9E1F0" alt="Most used languages" />
+<img width="100%" src="https://raw.githubusercontent.com/engmariamnabil06-bit/engmariamnabil06-bit/main/assets/languages.png" alt="Languages across my repositories" />
 
 <br/>
 
@@ -145,6 +144,6 @@ Open to learning, collaboration, and interesting opportunities.
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:17131F,50:5B4678,100:A78BC4" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/engmariamnabil06-bit/engmariamnabil06-bit/main/assets/footer.png" alt="Open to junior full-stack roles and freelance work" />
 
 </div>
