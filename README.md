@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://mariam-nabil.netlify.app"><img src="https://img.shields.io/badge/Portfolio-17131F?style=for-the-badge&logo=vercel&logoColor=C8A8E8" alt="Portfolio" /></a>
+<a href="https://mariamnabilawad.vercel.app"><img src="https://img.shields.io/badge/Portfolio-17131F?style=for-the-badge&logo=vercel&logoColor=C8A8E8" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/mariam-nabil-ba719a352"><img src="https://img.shields.io/badge/LinkedIn-17131F?style=for-the-badge&logo=linkedin&logoColor=C8A8E8" alt="LinkedIn" /></a>
 <a href="https://github.com/engmariamnabil06-bit"><img src="https://img.shields.io/badge/GitHub-17131F?style=for-the-badge&logo=github&logoColor=C8A8E8" alt="GitHub" /></a>
 
@@ -48,6 +48,22 @@ Hi, I'm **Mariam** — a developer who enjoys turning ideas into clean, useful, 
 ## ✦ Selected Projects
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Souqna</h3>
+      <p>A bilingual Arabic/English (RTL) storefront with a seller dashboard, a real database and a working admin side, built with Next.js, TypeScript and PostgreSQL.</p>
+      <a href="https://souqna-matgark.vercel.app">Live Preview ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/engmariamnabil06-bit/souqna">Source Code ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>LuxResto</h3>
+      <p>A fine-dining restaurant site for Sohag: menu, chef story, reservations and contact, in Arabic and English.</p>
+      <a href="https://luxresto.vercel.app">Live Preview ↗</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/engmariamnabil06-bit/resturant">Source Code ↗</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>RecallDose</h3>
@@ -91,7 +107,7 @@ Hi, I'm **Mariam** — a developer who enjoys turning ideas into clean, useful, 
     <td width="50%" valign="top">
       <h3>Portfolio</h3>
       <p>My personal space for showcasing projects, skills, and my development journey.</p>
-      <a href="https://mariam-nabil.netlify.app">Live Preview ↗</a>
+      <a href="https://mariamnabilawad.vercel.app">Live Preview ↗</a>
       &nbsp;·&nbsp;
       <a href="https://github.com/engmariamnabil06-bit/portfolio">Source Code ↗</a>
     </td>
